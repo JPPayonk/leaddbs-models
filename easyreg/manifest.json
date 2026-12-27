@@ -1,0 +1,8 @@
+{
+  "easyreg_v10.onnx": {
+    "sha256": "3efc2e374b6938af8b87ecf9eccbb656d3326c790d6d09e2cc33c69bd5fe583f",
+    "bytes": 85149751,
+    "source": "easyreg_v10_230103.h5",
+    "source_sha256": "78c9e1f715d7f225b3feaabaa37ce5adb511f1334d81a3ae7aaf5e2a45ece1de"
+  }
+}
